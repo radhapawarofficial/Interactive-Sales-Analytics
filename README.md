@@ -77,11 +77,7 @@ Amounts are plain numbers with no currency. **K = thousand.**
 
 Right-click any chart element, choose **Drill through → Raw_Data**, and Power BI opens the detail page already narrowed to what you clicked.
 
-![Right-click menu with Drill through to Raw_Data](images/drill-through-menu.png)
-
 *Right-clicking the Naypyitaw slice of the city donut offers Drill through → Raw_Data.*
-
-![Raw_Data page after drilling through from Naypyitaw](images/drill-through-result.png)
 
 *The Raw_Data page opens for Naypyitaw only. The Total row (117,128.71 in sales, 1,831 items) matches Naypyitaw's share on the dashboard.*
 
@@ -92,17 +88,11 @@ Right-click any chart element, choose **Drill through → Raw_Data**, and Power 
 
 Opened directly, with nothing drilled, the Raw_Data page shows every day:
 
-![Raw_Data page without a drill-through filter](images/raw-data-page.png)
-
 ### 2. A custom tooltip page
 
 Hover over a slice, bar or point and a small **Total Sales by Month** chart appears, showing January, February and March for just that slice. The tooltip is its own report page (`Tool_Tip_`), sized as a small card and linked to five charts: the city donut, the product-line chart, the payment pie and both column charts.
 
-![Tooltip page design](images/tooltip-page.png)
-
 *The tooltip page on its own: total sales by month for everything.*
-
-![Tooltip shown while hovering over the Cash slice](images/tooltip-on-hover.png)
 
 *Hovering over the Cash slice shows Cash by month: 44K, 38K and 37K, which adds up to Cash's 119K total.*
 
@@ -117,8 +107,6 @@ By default, a filter changes every visual on the page. I used **Edit interaction
 | Payment Mode | *Payment Mode* pie | The pie keeps showing all three methods |
 
 Every other card, table and chart still responds to all four filters.
-
-![Payment Mode filter set to Credit card and Ewallet](images/slicer-interaction.png)
 
 *With Credit card and Ewallet ticked, the cards, table and other charts narrow to 223.88K. The Payment Mode pie still shows all three methods.*
 
